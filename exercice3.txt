@@ -1,0 +1,11 @@
+1/Construire les images Docker
+=>docker-compose build
+2/Lancer tous les services
+=>docker-compose up
+3/Vérifier que les conteneurs sont en cours d’exécution
+=>docker ps
+4/Arrêter tous les services
+=>docker-compose down
+Bonus:
+Docker Compose simplifie le déploiement et la gestion de plusieurs microservices
+ à partir d’un seul fichier de configuration.
